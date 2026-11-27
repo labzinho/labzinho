@@ -1,7 +1,7 @@
-<h1 align="center">Olá, eu sou o Barbosa 👋</h1>
+<h1 align="center">Olá, eu sou o Marcelo Barbosa 👋</h1>
 
 <p align="center">
-  <b>Engenheiro de Dados · Professor · ~20 anos de mercado de tecnologia</b>
+  <b>Engenheiro de Dados · Professor · Mais de 20 anos de mercado de tecnologia</b>
 </p>
 
 <p align="center">
@@ -17,11 +17,27 @@
 
 ## 🧭 Sobre mim
 
-- 🛠️ Trabalho com **engenharia de dados** em escala: pipelines em **Apache Spark / PySpark**, data lakes e lakehouses na **AWS**.
-- 🧊 Tenho interesse especial em **formatos de tabela e armazenamento**: Apache Iceberg, Parquet, bancos colunares, wide-column e séries temporais.
-- 🤖 Venho explorando **sistemas multiagentes com LLMs** e GenAI aplicada a dados.
-- 🎓 Leciono no **MBA em Engenharia de Dados da FIAP**.
+Engenheiro de dados e professor. Comecei como desenvolvedor em 2003 (Java EE, Oracle, PL/SQL) e hoje me dedico a estudar, construir e ensinar sistemas de dados distribuídos.
 
+🎓 Leciono no **MBA em Engenharia de Dados da FIAP**.
+
+## 🔬 Áreas de pesquisa e interesse
+
+- ⚡ **Fast data e streaming:** pipelines de alto throughput e baixa latência com **Kafka, Spark Streaming, Cassandra e ScyllaDB**.
+- 🛡️ **Resiliência em sistemas distribuídos:** replicação, particionamento, consistência ajustável e tolerância a falhas.
+- 🧩 **Arquitetura orientada a eventos:** desacoplamento, event sourcing e processamento assíncrono.
+- 🧊 **Modelos de armazenamento:** row store, colunar, wide-column e séries temporais, e os trade-offs de cada um.
+- 📐 **Formatos abertos de tabela e arquivo:** Apache Iceberg e Parquet como base de lakehouses.
+- 🛠️ **Processamento distribuído:** Apache Spark / PySpark e o ecossistema de dados da **AWS**.
+- 🤖 **Sistemas multiagentes com LLMs** e GenAI aplicada a dados.
+
+## 🏅 Formação e certificações
+
+![DataStax Certified Professional on Apache Cassandra](https://img.shields.io/badge/DataStax%20Certified%20Professional-Apache%20Cassandra%E2%84%A2-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
+
+- **MBA em Big Data (Data Science)**: FIAP
+- **DataStax Certified Professional on Apache Cassandra™**: DataStax
+- **Confluent Developer Training** e **Confluent Operations Training** for Apache Kafka: Confluent
 ## 🧪 Laboratórios
 
 Material prático que uso em aula. Cada repositório traz um roteiro passo a passo para estudar um modelo de armazenamento ou uma ferramenta na prática.
@@ -32,11 +48,9 @@ Material prático que uso em aula. Cada repositório traz um roteiro passo a pas
 | [clickhouse-columnstore-demo](https://github.com/labzinho/clickhouse-columnstore-demo) | Armazenamento colunar com ClickHouse |
 | [cassandra-widecolumn-demo](https://github.com/labzinho/cassandra-widecolumn-demo) | Modelo wide-column com Apache Cassandra |
 | [iceberg-tableformat-demo](https://github.com/labzinho/iceberg-tableformat-demo) | A especificação do formato de tabela Apache Iceberg |
+| [influxdb-timeseries-demo](https://github.com/labzinho/influxdb-timeseries-demo) | Séries temporais com InfluxDB 3: line protocol, SQL, Parquet e dashboards no Grafana |
+| [nome-do-repo](https://github.com/labzinho/nome-do-repo) | Séries temporais e métricas com Prometheus e PromQL |
 | [airflow-lab](https://github.com/labzinho/airflow-lab) | Orquestração de pipelines com Apache Airflow + Spark |
-<!-- Adicione aqui os demais labs, por exemplo:
-| [nome-do-repo](https://github.com/labzinho/nome-do-repo) | Séries temporais com InfluxDB |
-| [nome-do-repo](https://github.com/labzinho/nome-do-repo) | Row store com PostgreSQL |
--->
 
 ## 🧰 Stack
 
@@ -47,15 +61,24 @@ Material prático que uso em aula. Cada repositório traz um roteiro passo a pas
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 
+**Streaming**
+
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Confluent](https://img.shields.io/badge/Confluent-0A0A0A?style=flat-square&logo=confluent&logoColor=white)
+![Spark Streaming](https://img.shields.io/badge/Spark%20Streaming-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+
 **Armazenamento e formatos**
 
 ![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-4E8EE9?style=flat-square&logo=apache&logoColor=white)
 ![Apache Parquet](https://img.shields.io/badge/Apache%20Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
 ![Apache Cassandra](https://img.shields.io/badge/Apache%20Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![ScyllaDB](https://img.shields.io/badge/ScyllaDB-6CD5E7?style=flat-square&logo=scylladb&logoColor=black)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 
 **AWS**
 
@@ -67,8 +90,10 @@ Material prático que uso em aula. Cada repositório traz um roteiro passo a pas
 ![Amazon SageMaker](https://img.shields.io/badge/SageMaker-01A88D?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Amazon QuickSight](https://img.shields.io/badge/QuickSight-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-**Ferramentas**
+**Linguagens e ferramentas**
 
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
