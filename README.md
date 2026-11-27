@@ -49,8 +49,9 @@ Material prático que uso em aula. Cada repositório traz um roteiro passo a pas
 | [cassandra-widecolumn-demo](https://github.com/labzinho/cassandra-widecolumn-demo) | Modelo wide-column com Apache Cassandra |
 | [iceberg-tableformat-demo](https://github.com/labzinho/iceberg-tableformat-demo) | A especificação do formato de tabela Apache Iceberg |
 | [influxdb-timeseries-demo](https://github.com/labzinho/influxdb-timeseries-demo) | Séries temporais com InfluxDB 3: line protocol, SQL, Parquet e dashboards no Grafana |
-| [nome-do-repo](https://github.com/labzinho/nome-do-repo) | Séries temporais e métricas com Prometheus e PromQL |
-| [airflow-lab](https://github.com/labzinho/airflow-lab) | Orquestração de pipelines com Apache Airflow + Spark |
+| [prometheus-docker-demo](https://github.com/labzinho/prometheus-docker-demo) | Séries temporais e métricas com Prometheus e PromQL |
+| [airflow-orchestration-demo](https://github.com/labzinho/airflow-orchestration-demo) | Orquestração de pipelines com Apache Airflow 3 e Spark: DAGs, data intervals, backfill, sensores e Assets |
+| [airflow-cluster-administration](https://github.com/labzinho/airflow-cluster-administration) | Administração de um cluster Airflow com Docker Compose: CeleryExecutor, workers, healthchecks e recuperação de falhas |
 
 ## 🧰 Stack
 
