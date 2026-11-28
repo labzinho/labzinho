@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Marcelo Barbosa 👋</h1>
+<h1 align="center">Olá, eu sou o Barbosa 👋</h1>
 
 <p align="center">
   <b>Engenheiro de Dados · Professor · Mais de 20 anos de mercado de tecnologia</b>
@@ -17,12 +17,18 @@
 
 ## 🧭 Sobre mim
 
-Engenheiro de dados e professor. Comecei como desenvolvedor em 2003 (Java EE, Oracle, PL/SQL) e hoje me dedico a estudar, construir e ensinar sistemas de dados distribuídos.
+Engenheiro de dados e professor. Formado em Análise de Sistemas e com MBA em Big Data pela FIAP.</br>
+Comecei como desenvolvedor em 2003 e hoje me dedico a estudar, construir e ensinar sistemas de dados distribuídos.
 
-🎓 Leciono no **MBA em Engenharia de Dados da FIAP**.
+🎓 Leciono no **MBA em Engenharia de Dados da [FIAP](https://www.fiap.com.br/mba/mba-em-engenharia-de-dados/)**.
 
-## 🔬 Áreas de pesquisa e interesse
+## 🔬 Áreas de pesquisa
+Meu principal interesse são sistemas de persistência. 
+* Como funcionam por dentro?
+* Quais as motivações de design desses sistemas?
+* Onde se aplicam em arquiteturas distribuídas?
 
+  
 - ⚡ **Fast data e streaming:** pipelines de alto throughput e baixa latência com **Kafka, Spark Streaming, Cassandra e ScyllaDB**.
 - 🛡️ **Resiliência em sistemas distribuídos:** replicação, particionamento, consistência ajustável e tolerância a falhas.
 - 🧩 **Arquitetura orientada a eventos:** desacoplamento, event sourcing e processamento assíncrono.
@@ -31,13 +37,6 @@ Engenheiro de dados e professor. Comecei como desenvolvedor em 2003 (Java EE, Or
 - 🛠️ **Processamento distribuído:** Apache Spark / PySpark e o ecossistema de dados da **AWS**.
 - 🤖 **Sistemas multiagentes com LLMs** e GenAI aplicada a dados.
 
-## 🏅 Formação e certificações
-
-![DataStax Certified Professional on Apache Cassandra](https://img.shields.io/badge/DataStax%20Certified%20Professional-Apache%20Cassandra%E2%84%A2-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
-
-- **MBA em Big Data (Data Science)**: FIAP
-- **DataStax Certified Professional on Apache Cassandra™**: DataStax
-- **Confluent Developer Training** e **Confluent Operations Training** for Apache Kafka: Confluent
 ## 🧪 Laboratórios
 
 Material prático que uso em aula. Cada repositório traz um roteiro passo a passo para estudar um modelo de armazenamento ou uma ferramenta na prática.
