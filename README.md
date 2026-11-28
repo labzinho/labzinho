@@ -52,19 +52,19 @@ Material prático que uso em aula. Cada repositório traz um roteiro passo a pas
 | [airflow-orchestration-demo](https://github.com/labzinho/airflow-orchestration-demo) | Orquestração de pipelines com Apache Airflow 3 e Spark: DAGs, data intervals, backfill, sensores e Assets |
 | [airflow-cluster-administration](https://github.com/labzinho/airflow-cluster-administration) | Administração de um cluster Airflow com Docker Compose: CeleryExecutor, workers, healthchecks e recuperação de falhas |
 
+Entre vários outros! ;)
+
 ## 🧰 Stack
 
 **Processamento e orquestração**
 
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-3776AB?style=flat-square&logo=python&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 
 **Streaming**
 
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Confluent](https://img.shields.io/badge/Confluent-0A0A0A?style=flat-square&logo=confluent&logoColor=white)
 ![Spark Streaming](https://img.shields.io/badge/Spark%20Streaming-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 
 **Armazenamento e formatos**
@@ -92,7 +92,7 @@ Material prático que uso em aula. Cada repositório traz um roteiro passo a pas
 
 **Linguagens e ferramentas**
 
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
